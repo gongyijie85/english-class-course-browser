@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "purpose": "Track explicit redistribution rights for course PDFs (not a copyright licence).",
+  "documents": [
+    {
+      "sha256": "a65dff269eff82a236c1039db3b6f7e386439f7cb23cbc60e30e4153ce8fbcaf",
+      "paths": [
+        "pdf/English_Class_Notes_Addictions.pdf",
+        "public/pdf/English_Class_Notes_Addictions.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "4ddd3db20ed44b84ed3e1093de0e0a2654bded0949a25184888bedfb51f91618",
+      "paths": [
+        "pdf/English_Learning_Notes_Comprehensive.pdf",
+        "public/pdf/English_Learning_Notes_Comprehensive.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "4f5102bdba074ad5c2c79c8bf97d92069f4b88f3394baa81c036a087efdf5aba",
+      "paths": [
+        "pdf/English_Lesson_Trends_Dialogue.pdf",
+        "public/pdf/English_Lesson_Trends_Dialogue.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "2b89ac837a8c27925891cfa4967f2bfc74700efef51eededa5d50c39c8104887",
+      "paths": [
+        "pdf/english_class_summary.pdf",
+        "public/pdf/english_class_summary.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "5f800d6799a657214e9c646ab4a3dc4e7eb374aa21433d14b3e161c06f036969",
+      "paths": [
+        "pdf/optimized/English_Class_Notes_Addictions_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "a75635f781e42624786beead70b32b0fc8a4abab58b0b1f5203087941295d5dd",
+      "paths": [
+        "pdf/optimized/English_Learning_Notes_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "15e01860889d6224e94fd1ba988fc8dc7ec6138628fe0ab12bdd63a12483ffb8",
+      "paths": [
+        "pdf/optimized/English_Lesson_Trends_Dialogue_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "743fc9c39287a3f43edd6270023c70ee479d0f8ea959d98f6f2f89cabd6f688d",
+      "paths": [
+        "pdf/optimized/english_class_summary_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "4e796b83ad2708589147c9931eb0549f261969796b88efd5d6513debc39da131",
+      "paths": [
+        "pdf/optimized/当下潮流与现象探讨_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "0153f9fbea11b284898877802bf8a923e58f3ef6c367edf3664641a63419ed89",
+      "paths": [
+        "pdf/optimized/未来社会发展趋势探讨_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "061040be1b7cfa58d0e66c3d1f35b0b96e1fcc7d5dcc441ffa33c32962905130",
+      "paths": [
+        "pdf/optimized/现代生活中的成瘾问题与应对_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "30d96f1fc09eeea32f24de57fd8e8270ef808644436cc15551255235cd0c2784",
+      "paths": [
+        "pdf/optimized/英语交流课讨论内容_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "deb5c3f420814a2a009c440af727c6d9571532b0aae3fe5b197a799f65d1689a",
+      "paths": [
+        "pdf/optimized/英语发音课_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "39714691b5f9b3eaffa0133dae252ec27773a32211808a15cb3e97eaaf1b96c8",
+      "paths": [
+        "pdf/optimized/英语发音课程学习资料_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "3c5cd7eb0639edf57e5a6ad68da30b3b88161905f9d1a4996b292850701e3035",
+      "paths": [
+        "pdf/optimized/英语口语表达练习_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "2715bf97bc2e2aa2d54f06df20b2ec62af338453861834a544eb34917af825ba",
+      "paths": [
+        "pdf/optimized/英语复合句核心句型复习资料_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "4fc1c0603f27ed012a65b3ee59d75a54d14fbd4b900ed6c02b5108a6ff03fca6",
+      "paths": [
+        "pdf/optimized/英语学习与面试技巧_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "ba3c992661773e998d13be485f085a14b7eb2015d81a017c95e7227e44c06282",
+      "paths": [
+        "pdf/optimized/英语学习与面试技巧_课堂版_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "dd130b4839f9e0a0049107e5e555cd548a8bfd6261e673c928e0ef3236e8c5f2",
+      "paths": [
+        "pdf/optimized/英语学习交流_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "b527fc7a57001676eb005514fe9aea7f40e84b274f911e600639e38a823d85d2",
+      "paths": [
+        "pdf/optimized/英语学习指导_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "b6abeaf29e36c754c3daff5d08f950e02376409feaad61e475da7cb88841de31",
+      "paths": [
+        "pdf/optimized/英语学习指导_课堂笔记总结-20260610-125349_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "d64d7bd4551d1dd7ae57e4cb53f2062b4b275a42e15eaea57300e2269a6d8fab",
+      "paths": [
+        "pdf/optimized/英语时态学习与AI应用交流_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "70f5bfa63f5541d80e6e64a3e35cb638e9704f181181afe6443ff9437c13f055",
+      "paths": [
+        "pdf/optimized/英语时态学习资料_对话范文版_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "82e81bf9a8e07a2b3242ad2fd2a2c2e7d3f52118b373e657e628914c0f751b82",
+      "paths": [
+        "pdf/optimized/课堂要点总结_Exercise_and_Health_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "20a043676aaf1f85e9775ef749c5db380cf6abf4cae4732b6b4a31d28cdaf7d3",
+      "paths": [
+        "pdf/optimized/锻炼相关探讨_optimized.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "b5b4a4e30d6538be92215fd4901bf0c51f0ea02a6433fb2877e26a749409287b",
+      "paths": [
+        "pdf/未来社会发展趋势探讨_课程版.pdf",
+        "public/pdf/未来社会发展趋势探讨_课程版.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "9dd85cbbf114e4801d73aa638dbae9d2090e0d61994b31109f9433832f159819",
+      "paths": [
+        "pdf/英语发音课程学习资料.pdf",
+        "public/pdf/英语发音课程学习资料.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "b382d0a93e9b8725155511c37b4a2cf733714510ace6edf64c5ed1aebe5a0a4e",
+      "paths": [
+        "pdf/英语复合句核心句型复习资料.pdf",
+        "public/pdf/英语复合句核心句型复习资料.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "8d145845606ffdba5b7257f94dfae45a368281e9d5327ffa12d33b322884a9b6",
+      "paths": [
+        "pdf/英语学习与面试技巧_课堂版.pdf",
+        "public/pdf/英语学习与面试技巧_课堂版.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "e681da50d81b9f1062c027f03af1b2dd63dfbc37ea0cae414816e9ab5a491604",
+      "paths": [
+        "pdf/英语时态学习资料_对话范文版.pdf",
+        "public/pdf/英语时态学习资料_对话范文版.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    },
+    {
+      "sha256": "0b73e0b1e3f0ee0784cf70d300d62be43eee142cd163154ba0772ad32b247b90",
+      "paths": [
+        "pdf/课堂要点总结_Exercise_and_Health.pdf",
+        "public/pdf/课堂要点总结_Exercise_and_Health.pdf"
+      ],
+      "status": "unverified",
+      "rights_holder": null,
+      "permission_evidence": null
+    }
+  ]
+}
