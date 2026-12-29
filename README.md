@@ -33,6 +33,10 @@ npm run build
 npm run preview
 ```
 
+## Content rights and license scope
+
+The repository has no project-wide open-source license at present; do not treat course PDFs, publisher materials, teacher handouts, or other third-party content as automatically reusable. See [CONTENT_RIGHTS.md](CONTENT_RIGHTS.md) and the file-hash inventory before distributing or adding course materials.
+
 ## Add new PDFs
 
 1. Put new PDF files into `D:\English Class\PDF`.
